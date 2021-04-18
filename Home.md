@@ -39,6 +39,6 @@ If the application's communication patterns are neighbor's communication and col
     export UTF_TRANSMODE=0          # Chained mode
 
 MPICH implements two types of communication methods, called Active Message and Tagged Message.
-Active and Tagged Messages are realized using a libfabric message features, fi_msg (Message Queue) and fi_tagged (Tagged Message Queue), respectively. The user may select it at the run-time option. The default method is Active Message (It is much robust than Tagged Message, currently). The following run-time option enables Tagged Message method:
+Active and Tagged Messages are realized using libfabric message features, fi_msg (Message Queue) and fi_tagged (Tagged Message Queue), respectively. The user may select it at the run-time option. The default method is Active Message (It is slower but much robust than Tagged Message, currently). The following run-time option enables Tagged Message method:
 
     export MPIR_CVAR_CH4_OFI_ENABLE_TAGGED=1 
