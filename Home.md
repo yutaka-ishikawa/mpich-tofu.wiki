@@ -36,7 +36,7 @@ MPICH-Tofu implements two methods of receiver's message buffer allocation, calle
 The Reserved method is faster than the Chained method, but the number of peers is limited to 127 processes.
 If the application's communication patterns are neighbor's communication and collective communications, whose degree of peers is smaller than 127, the Reserved method works. If not, please specify the following option:
 
-    export UTF_TRANSMODE=0          # Chained mode                                                              
+    export UTF_TRANSMODE=0          # Chained mode
 
 MPICH implements two types of communication methods, called Active Message and Tagged Message.
 Active and Tagged Messages are realized using a libfabric message features, fi_msg (Message Queue) and fi_tagged (Tagged Message Queue), respectively. The user may select it at the run-time option. The default method is Active Message (It is much robust than Tagged Message, currently). The following run-time option enables Tagged Message method:
