@@ -15,6 +15,8 @@ The basic communications, point-to-point and collective operations, have been te
     . /vol0004/apps/oss/spack/share/spack/setup-env.sh
      spack load mpich-tofu%fj
 
+## Compiler
+    mpicc, mpic++, mpif77, mpif90
 ### multiple thread
     . /vol0004/apps/oss/spack/share/spack/setup-env.sh
     spack load mpich-tofu%fj
