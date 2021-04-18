@@ -15,6 +15,15 @@ The basic communications, point-to-point and collective operations, have been te
     . /vol0004/apps/oss/spack/share/spack/setup-env.sh
      spack load mpich-tofu%fj
 
+## Compilers
+    mpicc, mpic++, mpif77, and mpif90
+
+## An example of batch script
+    export MPICH_HOME=`which mpich_exec | sed -e "s/bin\/mpich_exec//"`
+    export UTF_BG_LOAD=1
+    #export MPIR_CVAR_CH4_OFI_CAPABILITY_SETS_DEBUG=1
+    #export MPICH_TOFU_SHOW_PARAMS=1
+    mpich_exec ./a.out
 ## Compiler
     mpicc, mpic++, mpif77, mpif90
 ### multiple thread
