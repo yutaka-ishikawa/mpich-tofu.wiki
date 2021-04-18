@@ -24,7 +24,6 @@ The basic communications, point-to-point and collective operations, have been te
 ## An example of batch script
     export MPICH_HOME=`which mpich_exec | sed -e "s/bin\/mpich_exec//"`
     export UTF_BG_LOAD=1
-
     mpich_exec ./a.out
 
 ## Runtime options
