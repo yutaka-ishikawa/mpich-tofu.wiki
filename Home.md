@@ -32,3 +32,10 @@ Several runtime options are shown using the following options:
     export MPIR_CVAR_CH4_OFI_CAPABILITY_SETS_DEBUG=1
     export MPICH_TOFU_SHOW_PARAMS=1
 
+MPICH-Tofu implements two methods of receiver's message buffer allocation, called Aggressive and Chained.
+The Aggressive method is faster than the Chained method, but the number of peers is limited to 127 processes.
+If the application's communication patterns are neighbor's communication and collective communications, whose degree of peers is smaller than 127, the Aggressive method works. If not, please specify the following option:
+
+    export UTF_TRANSMODE=0          # Chained mode                                                              
+
+    export MPIR_CVAR_CH4_OFI_ENABLE_TAGGED=1 
