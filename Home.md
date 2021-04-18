@@ -27,7 +27,7 @@ The basic communications, point-to-point and collective operations, have been te
     mpich_exec ./a.out
 
 ## Runtime options
-Several runtime options are shown using the following options:
+Several runtime options are shown using the following options.
     export MPIR_CVAR_CH4_OFI_CAPABILITY_SETS_DEBUG=1
     export MPICH_TOFU_SHOW_PARAMS=1
 
