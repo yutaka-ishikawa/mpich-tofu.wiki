@@ -10,9 +10,9 @@ The basic communications, point-to-point and collective operations, have been te
 
 # How to Use
 ## single thread
-. /vol0004/apps/oss/spack/share/spack/setup-env.sh
-spack load mpich-tofu%fj
+    . /vol0004/apps/oss/spack/share/spack/setup-env.sh
+     spack load mpich-tofu%fj
 
 ## multiple thread
-. /vol0004/apps/oss/spack/share/spack/setup-env.sh
-spack load mpich-tofu%fj
+    . /vol0004/apps/oss/spack/share/spack/setup-env.sh
+    spack load mpich-tofu%fj
