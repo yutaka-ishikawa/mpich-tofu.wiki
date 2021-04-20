@@ -1,9 +1,8 @@
 # An Overview
 MPICH-tofu is an MPI library based on the MPICH implementation, that utilizes the Tofu-D interconnect on Fugaku. It has been developed in the FS2020 project.
-MPICH-tofu has been tested using gnu gcc and Fujitsu cross and native compilers.
-The current Spack provides only Fujitsu native compiler. That is, the users must use a Fugaku.
-Unfortunately, we found that it has a bug recently. Please wait for fixing this version.
-The gcc version has been working.
+MPICH-tofu has been tested mainly using gnu gcc.
+The current Spack provides only gnu gcc compiler. 
+Unfortunately, we found that MPICH libraries built by Fujitsu compilers have a bug recently. Please wait for fixing this issue.
 
 # Limitations
 It has been tested up to 65,536 processes.
@@ -11,13 +10,14 @@ The basic communications, point-to-point and collective operations, have been te
 
 # How to Use
 ## Environment Setting
-### single thread
+Please include the following commands on your .bashrc
+### For single thread
     . /vol0004/apps/oss/spack/share/spack/setup-env.sh
-     spack load mpich-tofu%fj
+     spack load mpich-tofu%gcc ~mt
 
-### multiple thread
+### For multiple thread
     . /vol0004/apps/oss/spack/share/spack/setup-env.sh
-    spack load mpich-tofu%fj
+    spack load mpich-tofu%gcc +mt
 ## Compilers
     mpicc, mpic++, mpif77, and mpif90
 
