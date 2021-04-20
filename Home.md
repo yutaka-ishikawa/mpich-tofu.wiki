@@ -19,7 +19,8 @@ Please include the following commands on your .bashrc
     . /vol0004/apps/oss/spack/share/spack/setup-env.sh
     spack load mpich-tofu%gcc +mt
 ## Compilers
-At this time, __mpicc__ for C and __mpic++__ for C++ compilers are available with additional shell environment variables.
+Spack cannot build a cross compiling environment, i.e., on a login node, in other words, you must login a compute node to use such a tool.
+However, __mpicc__ for C and __mpic++__ for C++ compilers are available in a login node with additional shell environment variables.
 Please include the following command in your .bashrc
 
     MPICH_CC=/opt/FJSVxos/devkit/aarch64/bin/aarch64-linux-gnu-gcc
