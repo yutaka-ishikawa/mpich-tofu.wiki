@@ -19,6 +19,8 @@ Please include the following commands on your .bashrc
     . /vol0004/apps/oss/spack/share/spack/setup-env.sh
     spack load mpich-tofu%gcc +mt
 ## Compilers
+At this time, __mpicc__ for C and __mpic++__ for C++ compilers are available with additional shell environments.
+
     mpicc, mpic++, mpif77, and mpif90
 
 ## An example of batch script
