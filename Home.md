@@ -1,7 +1,7 @@
 # An Overview
 MPICH-tofu is an MPI library based on the MPICH implementation, that utilizes the Tofu-D interconnect on Fugaku. It has been developed in the FS2020 project.
 MPICH-tofu has been tested mainly using gnu gcc.
-The current Spack provides only binariles built by gnu gcc compiler. That is, MPI applications are compiled by gnu gcc compiler, not a Fujitsu compiler.
+The current Spack provides only binariles built by gnu gcc compiler. That is, MPI applications may be compiled by gnu gcc compiler, not a Fujitsu compiler.
 Unfortunately, we recently found that MPICH libraries built by Fujitsu compilers have a bug. Please wait for fixing this issue for using Fujitsu compilers.
 
 # Limitations
