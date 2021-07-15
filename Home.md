@@ -7,7 +7,7 @@ Unfortunately, we recently found that MPICH libraries built by Fujitsu compilers
 # Limitations
 It has been tested up to 65,536 processes.
 The basic communications, point-to-point and collective operations, have been tested.
-MPI-IO is not supported
+MPI-IO is not supported.
 
 # How to Use
 ## Environment Setting
